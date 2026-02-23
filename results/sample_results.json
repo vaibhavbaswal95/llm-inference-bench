@@ -1,0 +1,46 @@
+[
+  {
+    "backend": "ollama",
+    "model": "llama3.2:3b",
+    "prompt_tokens": 42,
+    "output_tokens": 187,
+    "ttft_ms": 380,
+    "total_ms": 4450,
+    "tokens_per_sec": 42.0,
+    "ram_delta_mb": 0.5,
+    "vram_mb": 0.0
+  },
+  {
+    "backend": "ollama",
+    "model": "mistral:7b",
+    "prompt_tokens": 42,
+    "output_tokens": 201,
+    "ttft_ms": 520,
+    "total_ms": 8300,
+    "tokens_per_sec": 24.2,
+    "ram_delta_mb": 0.8,
+    "vram_mb": 0.0
+  },
+  {
+    "backend": "openai",
+    "model": "gpt-4o-mini",
+    "prompt_tokens": 42,
+    "output_tokens": 212,
+    "ttft_ms": 610,
+    "total_ms": 2500,
+    "tokens_per_sec": 84.8,
+    "ram_delta_mb": 0.2,
+    "vram_mb": 0.0
+  },
+  {
+    "backend": "openai",
+    "model": "gpt-4o",
+    "prompt_tokens": 42,
+    "output_tokens": 198,
+    "ttft_ms": 890,
+    "total_ms": 4100,
+    "tokens_per_sec": 48.3,
+    "ram_delta_mb": 0.2,
+    "vram_mb": 0.0
+  }
+]

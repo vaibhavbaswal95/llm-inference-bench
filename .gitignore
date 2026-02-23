@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+results/*.json
+!results/sample_results.json
+results/*.png
+.DS_Store
